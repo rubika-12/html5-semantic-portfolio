@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Rubika Devi | Get In Touch</title>
+  <meta name="description" content="Send a message to Rubika Devi. Accessible, keyboard navigable, validation-supported contact page for job inquiries and consultations.">
+  <link rel="canonical" href="https://rubikadevi.dev/contact.html">
+  
+  <!-- OpenGraph Metadata -->
+  <meta property="og:title" content="Contact Rubika Devi | Get In Touch">
+  <meta property="og:description" content="Get in touch with Rubika. Accessible contact form with full keyboard tab flow and visual validation guides.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rubikadevi.dev/contact.html">
+  <meta property="og:image" content="https://rubikadevi.dev/assets/images/og-image.jpg">
+
+  <!-- Core Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+  <!-- Skip-to-content Link -->
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <!-- Header Banner -->
+  <header role="banner">
+    <div class="container header-container">
+      <a href="index.html" class="logo" aria-label="Rubika Devi Portfolio Home">
+        Rubika Devi<span class="logo-dot" aria-hidden="true"></span>
+      </a>
+      <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open Navigation Menu">
+        <span aria-hidden="true" style="font-size: 1.5rem;">&#9776;</span>
+      </button>
+      <nav id="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Switch to Dark Mode">
+          <span aria-hidden="true">&#9680;</span>
+          <span class="theme-text">Dark Mode</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Landmark -->
+  <main id="main-content">
+    <div class="container section-padding">
+      <div style="text-align: center; margin-bottom: 3rem;">
+        <h1>Let's Create Something Inclusive</h1>
+        <p style="margin: 0.5rem auto 0 auto; max-width: 60ch;">Have a project in mind, need an accessibility audit, or want to say hello? Use the form below.</p>
+      </div>
+
+      <div class="contact-container">
+        <!-- Form submission success/failure alert area (programmatically focused on submit) -->
+        <div id="form-status-message" class="form-status" tabindex="-1" aria-live="polite"></div>
+        
+        <form id="portfolio-contact-form" novalidate>
+          
+          <!-- Name Field -->
+          <div class="form-group">
+            <label for="name">Full Name <span style="color: var(--error);" aria-hidden="true">*</span></label>
+            <input 
+              type="text" 
+              id="name" 
+              name="name" 
+              required 
+              aria-required="true"
+              aria-describedby="name-hint name-error"
+              autocomplete="name"
+              placeholder="e.g. Jane Doe">
+            <span id="name-hint" class="form-hint">Enter your full name or company name</span>
+            <div id="name-error" class="form-error-msg" style="display: none;"></div>
+          </div>
+
+          <!-- Email Field -->
+          <div class="form-group">
+            <label for="email">Email Address <span style="color: var(--error);" aria-hidden="true">*</span></label>
+            <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              required 
+              aria-required="true"
+              aria-describedby="email-hint email-error"
+              autocomplete="email"
+              placeholder="e.g. jane@example.com">
+            <span id="email-hint" class="form-hint">Your email is safe and will only be used to respond to your inquiry</span>
+            <div id="email-error" class="form-error-msg" style="display: none;"></div>
+          </div>
+
+          <!-- Subject Field -->
+          <div class="form-group">
+            <label for="subject">Subject <span style="color: var(--error);" aria-hidden="true">*</span></label>
+            <input 
+              type="text" 
+              id="subject" 
+              name="subject" 
+              required 
+              aria-required="true"
+              aria-describedby="subject-hint subject-error"
+              placeholder="e.g. Accessibility Audit Inquiry">
+            <span id="subject-hint" class="form-hint">Brief summary of why you are reaching out</span>
+            <div id="subject-error" class="form-error-msg" style="display: none;"></div>
+          </div>
+
+          <!-- Message Field -->
+          <div class="form-group">
+            <label for="message">Message Details <span style="color: var(--error);" aria-hidden="true">*</span></label>
+            <textarea 
+              id="message" 
+              name="message" 
+              rows="6" 
+              required 
+              aria-required="true"
+              aria-describedby="message-hint message-error"
+              placeholder="Describe your project, timeline, or feedback..."></textarea>
+            <span id="message-hint" class="form-hint">Minimum 10 characters detailing your request</span>
+            <div id="message-error" class="form-error-msg" style="display: none;"></div>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="btn btn-primary" style="width: 100%; border: none;">Submit Message</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Landmark -->
+  <footer role="contentinfo">
+    <div class="container footer-container">
+      <nav aria-label="Footer Quick Links">
+        <ul style="display: flex; gap: 1.5rem; list-style: none; margin-bottom: 1rem;">
+          <li><a href="index.html" style="color: var(--text-secondary);">Home</a></li>
+          <li><a href="about.html" style="color: var(--text-secondary);">About</a></li>
+          <li><a href="projects.html" style="color: var(--text-secondary);">Projects</a></li>
+          <li><a href="contact.html" style="color: var(--text-secondary);">Contact</a></li>
+        </ul>
+      </nav>
+      <ul class="social-links">
+        <li>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="Rubika Devi's GitHub Profile">
+            <span aria-hidden="true">GH</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Rubika Devi's LinkedIn Professional Profile">
+            <span aria-hidden="true">LN</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Rubika Devi's Twitter Account">
+            <span aria-hidden="true">TW</span>
+          </a>
+        </li>
+      </ul>
+      <p>&copy; 2026 Rubika Devi. All Rights Reserved. Built following WCAG 2.1 AAA Contrast standards.</p>
+    </div>
+  </footer>
+
+  <!-- Offscreen Live Announcer -->
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="assets/js/scripts.js"></script>
+</body>
+</html>

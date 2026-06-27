@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rubika Devi | Accessible Portfolio & UI Engineer</title>
+  <meta name="description" content="Welcome to the personal portfolio of Rubika Devi, an experienced Frontend Engineer specializing in web accessibility (a11y), clean semantic HTML5, and premium user experiences.">
+  <link rel="canonical" href="https://rubikadevi.dev/index.html">
+  
+  <!-- OpenGraph Metadata for Social Platforms -->
+  <meta property="og:title" content="Rubika Devi | Accessible Portfolio & UI Engineer">
+  <meta property="og:description" content="Portfolio of Rubika Devi. Focus on modern semantic web structures and WCAG compliance.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rubikadevi.dev/index.html">
+  <meta property="og:image" content="https://rubikadevi.dev/assets/images/og-image.jpg">
+  
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Rubika Devi | Accessible Portfolio & UI Engineer">
+  <meta name="twitter:description" content="Portfolio of Rubika Devi focusing on accessible web development.">
+  <meta name="twitter:image" content="https://rubikadevi.dev/assets/images/og-image.jpg">
+
+  <!-- Core Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+  <!-- Skip-to-content Link for Keyboard Users -->
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <!-- Header Banner -->
+  <header role="banner">
+    <div class="container header-container">
+      <a href="index.html" class="logo" aria-label="Rubika Devi Portfolio Home">
+        Rubika Devi<span class="logo-dot" aria-hidden="true"></span>
+      </a>
+      
+      <!-- Responsive Mobile Toggle Button -->
+      <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open Navigation Menu">
+        <span aria-hidden="true" style="font-size: 1.5rem;">&#9776;</span>
+      </button>
+      
+      <!-- Navigation Area -->
+      <nav id="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Switch to Dark Mode">
+          <span aria-hidden="true">&#9680;</span>
+          <span class="theme-text">Dark Mode</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Landmark -->
+  <main id="main-content">
+    
+    <!-- Hero Banner Section -->
+    <section class="hero section-padding" aria-label="Introduction Banner">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-tagline">Accessibility Specialist</span>
+          <h1>Building Digital Spaces Everyone Can Navigate</h1>
+          <p>Hi, I'm Rubika Devi. I craft high-performance websites specializing in Semantic HTML5, WCAG 2.1 compliance, and state-of-the-art interactive user experiences that leave no user behind.</p>
+          <div class="hero-btns">
+            <a href="projects.html" class="btn btn-primary" aria-label="View my portfolio projects">Explore Projects</a>
+            <a href="contact.html" class="btn btn-secondary" aria-label="Contact me for hire">Get In Touch</a>
+          </div>
+        </div>
+        <div class="hero-illustration">
+          <div class="avatar-container">
+            <div class="avatar-bg" aria-hidden="true"></div>
+            <img src="assets/images/profile.png" alt="Rubika Devi smiling profile portrait" class="avatar-image">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Grid Section -->
+    <section class="section-padding" aria-labelledby="featured-projects-title" style="background-color: var(--bg-secondary); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+      <div class="container">
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 3rem; flex-wrap: wrap; gap: 1rem;">
+          <div>
+            <h2 id="featured-projects-title">Featured Creations</h2>
+            <p style="margin: 0.5rem 0 0 0;">A selection of accessible designs built with pure semantic layouts.</p>
+          </div>
+          <a href="projects.html" class="btn btn-secondary" aria-label="View all portfolio projects">View All Projects &rarr;</a>
+        </div>
+        
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card" data-category="react">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=400&h=250" alt="Dashboard data graphs mockup screenshot" class="project-img">
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">A11y Audit</span>
+              </div>
+              <h3 class="project-title" id="proj-title-1">Accessible Analytics Dashboard</h3>
+              <p class="project-desc">A fully keyboard-navigable statistics portal featuring accessible keyboard screen reader navigation patterns and keyboard-trapped configurations.</p>
+              <div class="project-links">
+                <a href="projects.html" class="btn btn-secondary" aria-describedby="proj-title-1">View Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card" data-category="html">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=400&h=250" alt="E-commerce shopping interface page mockup" class="project-img">
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="project-tag">HTML5</span>
+                <span class="project-tag">WCAG 2.1</span>
+              </div>
+              <h3 class="project-title" id="proj-title-2">Inclusive E-Commerce Platform</h3>
+              <p class="project-desc">A shopping cart application optimized for screen readers and high contrast theme selectors, scoring 100 on Lighthouse audits.</p>
+              <div class="project-links">
+                <a href="projects.html" class="btn btn-secondary" aria-describedby="proj-title-2">View Details</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Content Info Landmark -->
+  <footer role="contentinfo">
+    <div class="container footer-container">
+      <nav aria-label="Footer Quick Links">
+        <ul style="display: flex; gap: 1.5rem; list-style: none; margin-bottom: 1rem;">
+          <li><a href="index.html" style="color: var(--text-secondary);">Home</a></li>
+          <li><a href="about.html" style="color: var(--text-secondary);">About</a></li>
+          <li><a href="projects.html" style="color: var(--text-secondary);">Projects</a></li>
+          <li><a href="contact.html" style="color: var(--text-secondary);">Contact</a></li>
+        </ul>
+      </nav>
+      
+      <!-- Social Media Icons (aria-labels provided for link descriptions) -->
+      <ul class="social-links">
+        <li>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="Rubika Devi's GitHub Profile">
+            <span aria-hidden="true">GH</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Rubika Devi's LinkedIn Professional Profile">
+            <span aria-hidden="true">LN</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Rubika Devi's Twitter Account">
+            <span aria-hidden="true">TW</span>
+          </a>
+        </li>
+      </ul>
+      <p>&copy; 2026 Rubika Devi. All Rights Reserved. Built following WCAG 2.1 AAA Contrast standards.</p>
+    </div>
+  </footer>
+
+  <!-- Offscreen Live Region for Dynamic Screen Reader Announcements -->
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="assets/js/scripts.js"></script>
+</body>
+</html>

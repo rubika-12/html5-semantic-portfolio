@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects Showcase | Rubika Devi Accessibility Engineer</title>
+  <meta name="description" content="Explore my portfolio of accessible, responsive, and performance-optimized projects. Filter by technology and inspect semantic markup.">
+  <link rel="canonical" href="https://rubikadevi.dev/projects.html">
+  
+  <!-- OpenGraph Metadata -->
+  <meta property="og:title" content="Projects Showcase | Rubika Devi Accessibility Engineer">
+  <meta property="og:description" content="Browse portfolio work from Rubika Devi, categorized and audited for accessibility.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rubikadevi.dev/projects.html">
+  <meta property="og:image" content="https://rubikadevi.dev/assets/images/og-image.jpg">
+
+  <!-- Core Styles -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+  <!-- Skip-to-content Link -->
+  <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+  <!-- Header Banner -->
+  <header role="banner">
+    <div class="container header-container">
+      <a href="index.html" class="logo" aria-label="Rubika Devi Portfolio Home">
+        Rubika Devi<span class="logo-dot" aria-hidden="true"></span>
+      </a>
+      <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open Navigation Menu">
+        <span aria-hidden="true" style="font-size: 1.5rem;">&#9776;</span>
+      </button>
+      <nav id="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Switch to Dark Mode">
+          <span aria-hidden="true">&#9680;</span>
+          <span class="theme-text">Dark Mode</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Landmark -->
+  <main id="main-content">
+    <div class="container section-padding">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <h1>Selected Projects Gallery</h1>
+        <p style="margin: 0.5rem auto 0 auto; max-width: 60ch;">A showcase of responsive applications, component libraries, and tools built with access-first engineering.</p>
+      </div>
+
+      <!-- Accessible Interactive Filter Controls -->
+      <section aria-label="Project filter options">
+        <div class="filter-controls">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="react" aria-pressed="false">React</button>
+          <button type="button" class="filter-btn" data-filter="html" aria-pressed="false">HTML5 & ARIA</button>
+          <button type="button" class="filter-btn" data-filter="css" aria-pressed="false">CSS Grid</button>
+        </div>
+      </section>
+
+      <!-- Projects Grid Display -->
+      <section aria-label="Portfolio list">
+        <div class="projects-grid">
+          
+          <!-- Card 1 -->
+          <article class="project-card" data-category="react">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=400&h=250" alt="Statistics graphs layout on screen" class="project-img">
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">A11y Audit</span>
+              </div>
+              <h3 class="project-title" id="p1-title">Accessible Analytics Dashboard</h3>
+              <p class="project-desc">A dashboard showcasing complex business intelligence visualizations. Includes screen reader compatible charts using high-contrast themes and alternative SVG table definitions.</p>
+              <div class="project-links">
+                <a href="https://github.com" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-describedby="p1-title">View Repository</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="project-card" data-category="html">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=400&h=250" alt="Clean code structure displayed inside text editor" class="project-img">
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="project-tag">HTML5</span>
+                <span class="project-tag">WCAG 2.1</span>
+              </div>
+              <h3 class="project-title" id="p2-title">Inclusive E-Commerce Platform</h3>
+              <p class="project-desc">An online storefront with detailed product pages, keyboard-accessible dropdown filters, check-out carts featuring full field error descriptions, and dynamic price total alerts.</p>
+              <div class="project-links">
+                <a href="https://github.com" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-describedby="p2-title">View Repository</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="project-card" data-category="html">
+            <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?auto=format&fit=crop&q=80&w=400&h=250" alt="Keyboard keys visual highlighting tab" class="project-img">
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="project-tag">JavaScript</span>
+                <span class="project-tag">Focus Trap</span>
+              </div>
+              <h3 class="project-title" id="p3-title">Accessible Modal & Dialogue Library</h3>
+              <p class="project-desc">A lightweight Javascript helper library to manage focus states inside popup dialogs, trapping focus correctly and restoring it when the modal is closed.</p>
+              <div class="project-links">
+                <a href="https://github.com" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-describedby="p3-title">View Repository</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="project-card" data-category="css">
+            <img src="https://images.unsplash.com/photo-1541462608141-ad4979e408c9?auto=format&fit=crop&q=80&w=400&h=250" alt="Sleek glass container mockup layout" class="project-img">
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="project-tag">CSS Grid</span>
+                <span class="project-tag">High Contrast</span>
+              </div>
+              <h3 class="project-title" id="p4-title">Glassmorphic UI Design System</h3>
+              <p class="project-desc">A modern, responsive component catalog including buttons, tags, cards, and sliders that respect system preferences like light/dark mode and reduced motion.</p>
+              <div class="project-links">
+                <a href="https://github.com" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-describedby="p4-title">View Repository</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="project-card" data-category="react">
+            <img src="https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&q=80&w=400&h=250" alt="Book open on desk with high contrast magnifying glass" class="project-img">
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">ARIA Live</span>
+              </div>
+              <h3 class="project-title" id="p5-title">High-Contrast Document Reader</h3>
+              <p class="project-desc">An interactive reading pane for blind or low-vision users. Includes text enlargement widgets, speech-to-text integration, and real-time page transition alerts.</p>
+              <div class="project-links">
+                <a href="https://github.com" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-describedby="p5-title">View Repository</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="project-card" data-category="css">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=400&h=250" alt="Abstract wireframe web grid lines" class="project-img">
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="project-tag">CSS Grid</span>
+                <span class="project-tag">Responsive</span>
+              </div>
+              <h3 class="project-title" id="p6-title">Responsive Fluid Grid Builder</h3>
+              <p class="project-desc">A CSS compilation toolkit generating ultra-fluid layout code based on modern mathematical units. Automatically tested on devices ranging from mobile to ultra-wide displays.</p>
+              <div class="project-links">
+                <a href="https://github.com" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" aria-describedby="p6-title">View Repository</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer Landmark -->
+  <footer role="contentinfo">
+    <div class="container footer-container">
+      <nav aria-label="Footer Quick Links">
+        <ul style="display: flex; gap: 1.5rem; list-style: none; margin-bottom: 1rem;">
+          <li><a href="index.html" style="color: var(--text-secondary);">Home</a></li>
+          <li><a href="about.html" style="color: var(--text-secondary);">About</a></li>
+          <li><a href="projects.html" style="color: var(--text-secondary);">Projects</a></li>
+          <li><a href="contact.html" style="color: var(--text-secondary);">Contact</a></li>
+        </ul>
+      </nav>
+      <ul class="social-links">
+        <li>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="Rubika Devi's GitHub Profile">
+            <span aria-hidden="true">GH</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Rubika Devi's LinkedIn Professional Profile">
+            <span aria-hidden="true">LN</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Rubika Devi's Twitter Account">
+            <span aria-hidden="true">TW</span>
+          </a>
+        </li>
+      </ul>
+      <p>&copy; 2026 Rubika Devi. All Rights Reserved. Built following WCAG 2.1 AAA Contrast standards.</p>
+    </div>
+  </footer>
+
+  <!-- Offscreen Live Announcer -->
+  <div id="sr-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="assets/js/scripts.js"></script>
+</body>
+</html>
