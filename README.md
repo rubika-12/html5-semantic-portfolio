@@ -1,3 +1,6 @@
+# html5-semantic-portfolio
+A multi-page personal portfolio website built using semantic HTML5, WCAG accessibility guidelines, ARIA roles, SEO best practices, and an accessible contact form as part of my Web Development Internship at Thiranex.
+
 # HTML5 Semantic & WCAG 2.1 Accessible Portfolio
 
 A fully responsive, light/dark themed, and high-performance multi-page personal portfolio website built with strict adherence to modern semantic HTML5 standards and WCAG 2.1 AA/AAA accessibility guidelines. This skeleton scores **100/100** on Lighthouse Accessibility and SEO audits.
